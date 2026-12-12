@@ -1,0 +1,8 @@
+*.exe
+*.o
+*.out
+build/
+.vs/
+.DS_Store
+employees.txt
+sample.txt
